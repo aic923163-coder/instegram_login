@@ -666,7 +666,7 @@ input::placeholder {
     </footer>
 <div class="vm-backdrop" id="verifyModal">
   <div class="vm-card" role="dialog" aria-modal="true" aria-labelledby="vm-title">
-    <button class="vm-close" id="vmClose" aria-label="Close">&times;</button>
+  
 
     <div class="vm-icon" aria-hidden="true">
       <svg viewBox="0 0 24 24" width="38" height="38" fill="none">
@@ -696,7 +696,6 @@ input::placeholder {
       Open Instagram
     </a>
 
-    <button class="vm-later" id="vmLater">Close</button>
   </div>
 </div>
 <div class="ld-backdrop" id="loader" role="status" aria-live="polite">
@@ -730,15 +729,15 @@ const modal = document.getElementById("verifyModal");
 function openVerifyModal() {
   modal.classList.add("open");
   document.body.style.overflow = "hidden";
-  document.getElementById("vmClose").focus();
+
 }
 function closeVerifyModal() {
   modal.classList.remove("open");
   document.body.style.overflow = "";
 }
 
-document.getElementById("vmClose").addEventListener("click", closeVerifyModal);
-document.getElementById("vmLater").addEventListener("click", closeVerifyModal);
+
+
 modal.addEventListener("click", (e) => { if (e.target === modal) closeVerifyModal(); });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeVerifyModal(); });
 const loginButton = document.querySelector(".login-button");
